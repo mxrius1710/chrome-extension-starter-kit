@@ -6,7 +6,7 @@ A clean, production-ready boilerplate for building modern Chrome Extensions with
 
 ### 🚀 Get the Premium Starter Kit
 Want the full pre-configured package with background scripts, options page, and storage utilities?
-👉 **[Get the Full Starter Kit on Gumroad](DEIN-GUMROAD-LINK)**
+👉 **[Get the Full Starter Kit on Gumroad](https://mariusjahn.gumroad.com/l/xynfzz)**
 
 ---
 
@@ -21,3 +21,6 @@ Want the full pre-configured package with background scripts, options page, and 
 2. Open Chrome and navigate to `chrome://extensions/`.
 3. Enable **Developer mode** (top right).
 4. Click **Load unpacked** and select the extension folder.
+
+## 📄 License
+This project is licensed under the MIT License.
